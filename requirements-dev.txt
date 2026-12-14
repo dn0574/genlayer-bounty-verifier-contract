@@ -1,0 +1,8 @@
+# Contract runtime: pinned by the header comment inside
+# contracts/bounty_proof_verifier.py (py-genlayer v0.4.0 runner).
+#
+# Development / test only:
+pytest>=8.0
+genlayer-test>=0.30.0
+# The linter is still a pre-release for v0.4 pins: pip install -U --pre genvm-linter
+genvm-linter>=0.11.1rc2
